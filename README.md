@@ -3,7 +3,7 @@
 Virtually all of my time is focused on my computer engineering degree or my current employment. In rare moments of spare time I'll work on projects here.
 
 
-#### I don't use LLMs to generate code. For details see [my personal code of LLM usage](https://kingsfoil.org/posts/1739602800_how_i_use_llms.html)
+#### The projects listed here are not LLM generated. For details see [my personal code of LLM usage](https://kingsfoil.org/posts/1739602800_how_i_use_llms.html)
 
 - 🔭 Some projects I've worked on
   - [prxs](https://github.com/alex0112/prxs) (A MITM tool for Unix, written in Rust) 
