@@ -2,12 +2,10 @@
 
 Virtually all of my time is focused on my computer engineering degree or my current employment. In rare moments of spare time I'll work on projects here. Though truthfully more and more I put work into projects on instances of [forgejo](https://forgejo.org/), none of which are public at this time.
 
-I don't put a lot of time into maintaining a web presence at this point in my life. But you can possibly see some of my recent activity on mastodon or on my personal site [kingsfoil.org](https://kingsfoil.org).
+I don't put a lot of time into maintaining a web presence at this point in my life. But you can possibly see some of my recent activity on mastodon or on my personal site.
 
 
-
-
-#### The projects listed here are not LLM generated. For details see [my personal code of LLM usage](https://kingsfoil.org/posts/1739602800_how_i_use_llms.html)
+#### The projects listed here are _not_ LLM generated. For details see [my personal code of LLM usage](https://kingsfoil.org/posts/1739602800_how_i_use_llms.html)
 
 - Past projects I've worked on
   - [prxs](https://github.com/alex0112/prxs) (A UNIX-flavored MITM tool, written in Rust) 
@@ -21,8 +19,11 @@ I don't put a lot of time into maintaining a web presence at this point in my li
   - Email: `alex0112 at protonmail.com`
   - Matrix `@kingsfoil:matrix.kingsfoil.org`
   - Mastodon [`@kingsfoil@fosstodon.org`](https://fosstodon.org/@kingsfoil)
+  - Personal Site [`https://kingsfoil.org`](https://kingsfoil.org)
+  - LinkedIn [`https://codeberg.org/kingsfoil`](https://codeberg.org/kingsfoil)
   - Pixelfed [`@kingsfoil@pixelfed.social`](https://pixelfed.social/kingsfoil)
   - Gitea [`https://gitea.com/kingsfoil`](https://gitea.com/kingsfoil)
+  - Codeberg [`https://codeberg.org/kingsfoil`](https://codeberg.org/kingsfoil)
 - Currently reading:
   - A lot of things
 
