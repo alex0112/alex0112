@@ -27,7 +27,7 @@ I don't put a lot of time into maintaining a web presence at this point in my li
 - Currently reading:
   - A lot of things
 
-Recently my interests tend towards systems programming, embedded Rust, RTOS/embassy, ESP32, wireless protocols, LORA, firmware analysis, low-level security, electrical engineering, analog circuitry, mathematics, physics, digital logic design, and other things within that general realm. 
+Recently my interests tend towards systems programming, embedded Rust, RTOS/embassy, ESP32, wireless protocols, LORA, firmware analysis, low-level security, electrical engineering, analog circuitry, mathematics, physics, digital logic design, and other things within that general realm. I also enjoy working with and developing automated security testing tools.
 
 Feel free to contact me through one of my public channels if you'd like to discuss any of those topics. Please don't be a [meat proxy](https://gruhn.me/blog/2026-08-03/) though.
 
