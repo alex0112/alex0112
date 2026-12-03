@@ -20,7 +20,7 @@ I don't put a lot of time into maintaining a web presence at this point in my li
   - Matrix `@kingsfoil:matrix.kingsfoil.org`
   - Mastodon [`@kingsfoil@fosstodon.org`](https://fosstodon.org/@kingsfoil)
   - Personal Site [`https://kingsfoil.org`](https://kingsfoil.org)
-  - LinkedIn [`https://codeberg.org/kingsfoil`](https://codeberg.org/kingsfoil)
+  - LinkedIn [`linkedin.com/in/kingsfoil`](https://linkedin.com/in/kingsfoil)
   - Pixelfed [`@kingsfoil@pixelfed.social`](https://pixelfed.social/kingsfoil)
   - Gitea [`https://gitea.com/kingsfoil`](https://gitea.com/kingsfoil)
   - Codeberg [`https://codeberg.org/kingsfoil`](https://codeberg.org/kingsfoil)
